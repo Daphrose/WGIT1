@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <ul>
+           <li><a href="#home" style="color:inherit; text-decoration:none;">Home</a></li>
+      <li><a href="#about" style="color:inherit; text-decoration:none;">About Me</a></li>
+      <li><a href="#skills" style="color:inherit; text-decoration:none;">Skills</a></li>
+      <li><a href="#contact" style="color:inherit; text-decoration:none;">Contact</a></li>
+        </ul>
+    </header>
+    <main>
+   <section id="home">
+    <div class="home-container">
+         <div class="home-image">
+            <img src="images/WhatsApp Image 2025-06-26 at 12.28.31_0edc72b3.jpg" alt="Profile Image">
+        </div>
+        <div class="home-text">
+            <p>I’m a passionate Data Analyst & Web Designer who loves turning raw data into meaningful 
+                insights and transforming creative ideas into beautiful, functional websites. With a blend of
+                analytical thinking and design skills, I aim to deliver solutions that are not only 
+                accurate but also visually engaging and user-friendly. Explore my work, and let’s build something amazing together!</p>
+        </div>
+       
+    </div>
+</section>
+
+     <section id="about">
+       <p>I am a dedicated professional with skills in data analysis and web design. 
+        I enjoy working with data to uncover insights that guide decision-making, 
+        while also creating clean and user-friendly web designs that bring ideas to life. 
+        Combining analytical thinking with creative design, I strive to deliver solutions that are both impactful and visually engaging.</p>
+     </section>
+      <section id="skills">
+  <div class="my-skills">
+    <legend>My Skills</legend>
+    <table class="progress-table">
+      <tr>
+        <th>Skill</th>
+        <th>Progress</th>
+      </tr>
+      <tr>
+        <td>Data Analysis</td>
+        <td><progress value="90" max="100"></progress> 90%</td>
+      </tr>
+      <tr>
+        <td>Excel (Advanced)</td>
+        <td><progress value="85" max="100"></progress> 85%</td>
+      </tr>
+      <tr>
+        <td>Web Design</td>
+        <td><progress value="80" max="100"></progress> 80%</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+
+       <section id="contact">
+        <form id="contactForm" novalidate>
+                    <fieldset>
+                    <legend>Personal Details</legend>
+
+
+                    <div class="row">
+                    <div>
+                    <label for="name">Full name <span aria-hidden="true">*</span></label>
+                    <input id="name" name="name" type="text" required minlength="2" placeholder="Your full name" />
+                    </div>
+
+
+                    <div>
+                    <label for="email">Email <span aria-hidden="true">*</span></label>
+                    <input id="email" name="email" type="email" required placeholder="you@example.com" />
+                    </div>
+                    </div>
+
+                    <div>
+                    <label for="contact">Contact / Phone</label>
+                    <input id="contact" name="contact" type="text" inputmode="tel" pattern="[0-9+()\-\s]{7,20}" placeholder="e.g. +254 7xx xxx xxx" />
+                    </div>
+                    </fieldset>
+
+                    <fieldset>
+                    <legend>Message</legend>
+                    <label for="message">Your message <span aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Write your message here..."></textarea>
+                    </fieldset>
+
+                    <div class="actions">
+                    <button type="submit">Send message</button>
+                    <button type="reset">Reset</button>
+                    <div id="status" aria-live="polite" style="margin-left:12px"></div>
+                    </div>
+</form>
+       </section>
+    </main>
+
+</body>
+</html>
